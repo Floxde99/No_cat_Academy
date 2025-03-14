@@ -4,6 +4,19 @@
     gap: 5px;
     width: 80%;
     padding-top: 10px;
+
+    display: flex;
+    flex-direction: column;
+
+    div {
+        display: flex;
+        justify-content: space-between;
+        width: auto;
+
+        label {
+            display: flex;
+        }
+    }
 }
 
 article {
@@ -38,5 +51,73 @@ article {
 }
 
 .norm {
-border: 2px solid rgb(83, 83, 83);
+    border: 2px solid rgb(83, 83, 83);
+}
+
+.hidden {
+    display: none;
+}
+
+.sent-modal {
+    height: fit-content;
+    padding: 20px;
+    background-color: #e7e7e7;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+
+    p {
+        color: rgb(0, 79, 112);
+    }
+}
+
+.modal-background {
+    background-color: rgba(0, 0, 0, 0.671);
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    top: 0;
+    z-index: 1000;
+}
+
+.separator {
+    border-top: 2px solid #00000057; /* Ligne de séparation avec une couleur semi-transparente */
+    margin: 15px 0; /* Espacement autour de la ligne */
+}
+
+.modal-header{
+    display: flex;
+    justify-content: space-between;
+}
+
+form#contact-form {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.submit-btn{
+font-weight:bold !important ;
+}
+
+.form-title{
+    padding-bottom: 20px;
+}
+
+.card-title {
+    font-size: 32px !important;
+}
+
+#sentModal{
+    font-family: "catcafe";
+font-size: 25px !important;
+color: rgb(0, 56, 80);
+
+}
+
+form#contact-form .modal-footer {
+    display: flex;         /* Utilisation de Flexbox */
+    justify-content: center;  /* Centrer horizontalement */
+    width: 100%;            /* Assurer que le conteneur prend toute la largeur disponible */
 }
